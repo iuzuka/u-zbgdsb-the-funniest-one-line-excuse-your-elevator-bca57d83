@@ -31,7 +31,12 @@ standing arrangement, and arrangements can be renegotiated. So one
 morning the car simply pauses where there are no doors, no signal and
 no exit, and lets the boy who cried emergency sit inside one of his
 own making. That is the whole revenge: patient, mechanical, and
-measured in waiting.
+measured in waiting. The wording keeps that ledger in the foreground:
+an identifiable culprit, an exact count, a start month, and one
+possessive — *my* alarm — to make the grievance personal rather than
+mechanical. The closing clause threatens nothing an elevator cannot
+actually do; it simply reclassifies waiting, the one thing it
+controls, as today's emergency.
 
 ## Referral
 
